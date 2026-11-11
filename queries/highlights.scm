@@ -19,7 +19,7 @@
 
 ;; special forms + core macros in head position (the canonical (reflect/special-forms)).
 ((list . (symbol) @keyword.control)
- (#any-of? @keyword.control "if" "do" "fn" "let" "letrec" "quote" "quasiquote" "impl" "when" "unless" "cond" "and" "or" "match" "match*" "case" "comment" "try" "catch" "throw" "receive" "binding" "dolist" "doseq" "dotimes" "for" "->" "spawn" "spawn-link" "error" "with-out-str" "with-err-str"))
+ (#any-of? @keyword.control "if" "do" "fn" "let" "letrec" "quote" "quasiquote" "impl" "when" "cond" "and" "or" "match" "case" "comment" "try" "catch" "throw" "receive" "binding" "doseq" "for" "->" "spawn" "spawn-link" "error" "with-out-str" "with-err-str"))
 
 ;; docstrings: in a doc-carrying def… form ((reflect/doc-forms)) the string right after the
 ;; name — or after the parameter list — DOCUMENTS the definition rather than being a
