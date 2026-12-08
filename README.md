@@ -49,7 +49,7 @@ Point `nvim-treesitter` at this grammar (until it's upstreamed):
 
 ```lua
 require('nvim-treesitter.parsers').get_parser_configs().brood = {
-  install_info = { url = '~/src/broodlang/brood-treesitter', files = { 'src/parser.c', 'src/scanner.c' } },
+  install_info = { url = '/data/src/broodlang/brood-treesitter', files = { 'src/parser.c', 'src/scanner.c' } },
   filetype = 'brood',
 }
 vim.filetype.add({ extension = { blsp = 'brood' } })
@@ -81,7 +81,7 @@ installed for the injection to resolve):
 
 ```lua
 require('nvim-treesitter.parsers').get_parser_configs().bml = {
-  install_info = { url = '~/src/broodlang/brood-treesitter', location = 'bml', files = { 'src/parser.c' } },
+  install_info = { url = '/data/src/broodlang/brood-treesitter', location = 'bml', files = { 'src/parser.c' } },
   filetype = 'bml',
 }
 vim.filetype.add({ extension = { bml = 'bml' } })
